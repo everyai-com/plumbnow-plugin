@@ -1,0 +1,32 @@
+{
+  "name": "plumbnow",
+  "version": "1.0.0",
+  "description": "Plan plumbing visits: diagnose issue, find slots, quote job, compare plumbers, build dispatch request, maintenance plan.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://plumb-now.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/plumbnow-plugin",
+  "license": "MIT",
+  "keywords": [
+    "build",
+    "compare",
+    "diagnose",
+    "dispatch",
+    "find",
+    "issue",
+    "maintenance",
+    "plan",
+    "plumbers",
+    "quote",
+    "request",
+    "slots",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "PlumbNow",
+  "documentationUrl": "https://plumb-now.magicteams.ai/",
+  "supportUrl": "https://plumb-now.magicteams.ai/support",
+  "privacyPolicyUrl": "https://plumb-now.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://plumb-now.magicteams.ai/terms"
+}

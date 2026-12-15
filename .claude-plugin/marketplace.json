@@ -1,0 +1,14 @@
+{
+  "name": "plumbnow",
+  "description": "PlumbNow: Plan plumbing visits.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "plumbnow",
+      "source": "./",
+      "description": "Plan plumbing visits: diagnose issue, find slots, quote job, compare plumbers, build dispatch request, maintenance plan."
+    }
+  ]
+}

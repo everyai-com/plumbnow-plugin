@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "plumbnow": {
+      "type": "http",
+      "url": "https://plumb-now.magicteams.ai/mcp"
+    }
+  }
+}
