@@ -1,6 +1,6 @@
 {
   "name": "plumbnow",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Plan plumbing visits: diagnose issue, find slots, quote job, compare plumbers, build dispatch request, maintenance plan.",
   "author": {
     "name": "Magicteams AI"
